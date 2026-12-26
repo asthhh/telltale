@@ -2,7 +2,7 @@
 
 Is the crack in your wall growing? Three paper cards and a phone answer in tenths of a millimetre.
 
-After the earthquakes of 23 January and 4 March 2024, people in Almaty filed [about 400 requests](https://krisha.kz/content/news/2024/povrezhdeniya-ot-zemletryaseniy-almatincy-podali-400-zayavok) about damaged homes. Most were told that the damage was not serious. A crack that stays still is a job for a plasterer. A crack that keeps moving is a job for an engineer. Nobody can see the difference by eye.
+After the earthquakes of 23 January and 4 March 2024, people in Almaty filed [about 400 requests](https://krisha.kz/content/news/2024/povrezhdeniya-ot-zemletryaseniy-almatincy-podali-400-zayavok) about damaged homes. The first inspection found nothing serious. But a crack can change later. A crack that stays still is a job for a plasterer. A crack that keeps moving is a job for an engineer. Nobody can see the difference by eye.
 
 ![The result page](docs/2-result.png)
 
