@@ -1,0 +1,23 @@
+{
+ "cases": 40,
+ "photosMissed": 0,
+ "error_mm": {
+  "n": 40,
+  "median": 0.023,
+  "p95": 0.065,
+  "max": 0.115
+ },
+ "withoutCardB_mm": {
+  "n": 40,
+  "median": 0.17,
+  "p95": 0.338,
+  "max": 0.454
+ },
+ "nothingMoved_mm": {
+  "n": 14,
+  "median": 0.018,
+  "p95": 0.036,
+  "max": 0.039
+ },
+ "msPerPhoto": 262
+}

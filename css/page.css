@@ -1,0 +1,32 @@
+@font-face{font-family:Geologica;src:url(../fonts/geologica-latin-wght-normal.woff2) format("woff2");font-weight:100 900;unicode-range:U+0000-00FF,U+2000-206F,U+2212}
+@font-face{font-family:Geologica;src:url(../fonts/geologica-cyrillic-wght-normal.woff2) format("woff2");font-weight:100 900;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Geologica;src:url(../fonts/geologica-cyrillic-ext-wght-normal.woff2) format("woff2");font-weight:100 900;unicode-range:U+0460-052F}
+:root{--ink:#12181b;--quiet:#4b565b;--wall:#dfe4e3;--page:#f6f8f7;--line:#aeb8b8;--red:#c4001f;--blue:#0a5a9c;--ok:#0b6b3a}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--page);color:var(--ink);font:400 17px/1.55 Geologica,system-ui,sans-serif}
+header,main>section{padding-inline:clamp(18px,5vw,76px)}
+header{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;align-items:center;padding-block:14px;background:var(--wall)}
+.name{margin:0;font-size:22px;font-weight:800;letter-spacing:-.02em}
+nav{display:flex;gap:2px}nav button{border:0;background:none;padding:8px 10px;min-height:44px;font-weight:500}nav button[aria-pressed=true]{text-decoration:underline;text-underline-offset:7px;text-decoration-thickness:3px;text-decoration-color:var(--red)}
+h1,h2,h3{line-height:1.12;letter-spacing:-.02em;margin:0}h1{font-size:clamp(36px,5.4vw,70px);font-weight:800;max-width:11em}h2{font-size:23px;font-weight:700}h3{font-size:19px;font-weight:700}
+.top{background:var(--wall);display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:end}
+.top>div{padding-block:34px 44px}.lead{font-size:20px;max-width:36em;margin:22px 0 26px}#wall{display:block;background:#eceeeb;overflow:hidden;align-self:stretch;height:100%;min-height:260px;margin-right:calc(-1*clamp(18px,5vw,76px));width:calc(100% + clamp(18px,5vw,76px))}
+button,input,select{font:inherit;color:inherit}button{min-height:48px;padding:10px 20px;border:2px solid var(--ink);border-radius:0;background:transparent;font-weight:600;cursor:pointer}button:hover:not(:disabled){background:#0001}button:disabled{opacity:.5;cursor:default}
+button.main{background:var(--ink);color:#fff}button.main:hover:not(:disabled){background:#2c3a40}button.link,a{border:0;min-height:44px;padding:8px 0;color:var(--blue);background:none;font-weight:500;text-decoration:underline;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}.row{display:flex;flex-wrap:wrap;gap:12px 14px;align-items:center}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,48px);padding-block:38px;counter-reset:s}.steps>div{counter-increment:s;border-top:4px solid var(--ink);padding-top:14px}.steps h2::before{content:counter(s) ". "}.steps p{margin:10px 0 0;max-width:34em}
+.work{display:grid;grid-template-columns:minmax(240px,310px) minmax(0,1fr);gap:clamp(24px,4vw,60px);background:#fff;padding-block:40px;border-block:1px solid var(--line)}
+.side{display:flex;flex-direction:column;gap:16px;align-items:stretch}#list{display:flex;flex-wrap:wrap;gap:8px}#list button{border-width:1px;min-height:44px;padding:6px 14px}#list button[aria-pressed=true]{background:var(--ink);color:#fff}
+label span{display:block;font-weight:600;font-size:15px;margin-bottom:4px}input,select{width:100%;min-height:48px;padding:8px 12px;border:1px solid var(--quiet);border-radius:0;background:#fff}.inline{display:flex;gap:12px;align-items:center;margin:10px 0}.inline span{margin:0}.inline select{width:auto}
+#msg{margin:0;min-height:1.5em}#msg.bad{color:var(--red);font-weight:500}.quiet{color:var(--quiet);font-size:15px;margin:0}
+#verdict h2{font-size:clamp(30px,3.9vw,48px);font-weight:800;max-width:15em}#verdict p{font-size:18px;max-width:40em;margin:12px 0 0}#verdict .quiet{font-size:15px}.hot{color:var(--red)}.ok{color:var(--ok)}.note{margin:0 0 16px;padding:10px 14px;background:var(--wall);font-size:15px}
+figure{margin:28px 0 0}figcaption{font-weight:600;margin-bottom:6px}svg text{font-family:Geologica,sans-serif;font-size:13px;fill:var(--ink)}#chart svg{display:block;width:100%;max-width:820px;height:auto}
+.rule{stroke:#d9dfdf}.zero{stroke:var(--quiet)}.open{stroke:var(--red);stroke-width:3;fill:none}.slip{stroke:var(--blue);stroke-width:2.5;fill:none;stroke-dasharray:7 5}.err{stroke:var(--red);stroke-width:1.5}.dot{fill:var(--red)}.slipdot{fill:var(--blue)}.quake{stroke:var(--ink);stroke-dasharray:2 4;stroke-width:1.5}svg .lo{fill:var(--red);font-weight:600}svg .ls{fill:var(--blue);font-weight:600}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;max-width:820px;margin:22px 0;font-variant-numeric:tabular-nums}th{text-align:left;font-size:14px;font-weight:600;color:var(--quiet)}td,th{padding:8px 14px 8px 0;border-bottom:1px solid #d9dfdf;vertical-align:middle}.r{text-align:right}td img{display:block;width:150px;height:auto}
+#quakes{margin-top:34px}#shakes ul{margin:8px 0;padding-left:1.1em}#shakes a{display:inline-block;padding:3px 0;min-height:0}
+.call{padding-block:38px}.call h2{font-size:28px}.call ul{margin:14px 0;padding-left:1.1em}.call li{margin:5px 0}.call p{max-width:44em}.foot{padding-block:6px}.foot:last-of-type{padding-bottom:40px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;z-index:9;padding:12px}#paper{display:none}
+@media(max-width:820px){.top,.work,.steps{grid-template-columns:minmax(0,1fr)}.top>div{padding-bottom:0}#wall{margin-inline:calc(-1*clamp(18px,5vw,76px));width:calc(100% + 2*clamp(18px,5vw,76px));min-height:0;height:auto}td img{width:92px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+@page{size:A4;margin:14mm}
+@media print{body>:not(#paper){display:none!important}body{background:#fff}#paper{display:block;font-size:12pt}#paper h1{font-size:20pt;max-width:none;margin-bottom:6mm}#paper h2{font-size:16pt}#paper p{margin:3mm 0}#paper svg{display:block}.sheet svg{margin:6mm 0}.record table{font-size:11pt}.pics{display:flex;gap:6mm}.pics figure{flex:1;margin:4mm 0}.pics img{width:100%}.record figure svg{max-width:150mm}}

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Telltale: is the crack in your wall growing?</title>
+  <meta name="description" content="Three paper cards and a phone show how far a cracked wall has moved, in tenths of a millimetre. Free, in the browser, nothing is uploaded.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23fff'/><path d='M2 2h28v28H2zM7 7v18h18V7z' fill-rule='evenodd'/><circle cx='16' cy='16' r='4' fill='%23e4002b'/></svg>">
+  <link rel="stylesheet" href="css/page.css">
+</head>
+<body>
+  <a class="skip" href="#result">Skip to the result</a>
+  <header><p class="name">Telltale</p><nav aria-label="Language"><button type="button" data-ui="en">English</button><button type="button" data-ui="ru">Русский</button><button type="button" data-ui="kk">Қазақша</button></nav></header>
+  <main>
+    <section class="top"><div><h1 data-t="title"></h1><p class="lead" data-t="lead"></p><div class="row"><button type="button" class="main" id="print" data-t="cards"></button><button type="button" id="try" data-t="sample"></button></div></div><svg id="wall" viewBox="4 -8 166 88" aria-hidden="true"></svg></section>
+    <section class="steps"><div><h2 data-t="h1"></h2><p data-t="s1"></p></div><div><h2 data-t="h2"></h2><p data-t="s2"></p></div><div><h2 data-t="h3"></h2><p data-t="s3"></p></div></section>
+    <section id="result" class="work">
+      <div class="side"><div id="list" role="group"></div><label id="whereBox"><span data-t="where"></span><input id="where" maxlength="80"></label><button type="button" class="main" id="pick"></button><input type="file" id="files" accept="image/*" multiple hidden><p id="msg" role="status"></p><p class="quiet" data-t="keep"></p></div>
+      <div class="out"><p id="note" class="note" hidden></p><div id="verdict" aria-live="polite"></div><div id="chart"></div><div id="visits"></div><div class="row"><button type="button" id="report" data-t="report"></button></div>
+        <section id="quakes"><h3 data-t="quakeH"></h3><label class="inline"><span data-t="city"></span><select id="city"></select></label><div id="shakes"></div><p class="quiet" data-t="quakeSrc"></p></section></div>
+    </section>
+    <section class="call"><h2 data-t="callH"></h2><ul id="call"></ul><p data-t="callP"></p><p class="quiet" data-t="src"></p></section>
+    <section id="more" class="row foot"><button type="button" class="link" id="save" data-t="save"></button><button type="button" class="link" id="drop" data-t="remove"></button></section>
+    <section class="row foot"><button type="button" class="link" id="load" data-t="load"></button><input type="file" id="copy" accept=".json,application/json" hidden><a href="https://github.com/asthhh/telltale#readme" data-t="how"></a></section>
+  </main>
+  <div id="paper"></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
