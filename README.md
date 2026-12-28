@@ -18,7 +18,7 @@ It shows how far the crack opened or closed, how far the sides slid, and nearby 
 
 - **Finding the cards** (`js/find.js`). Dark frames are found, then all 25 dots of each card are placed to a small part of a pixel. A dot is solid or a ring. Both have the same centre, so the code that numbers the card costs no accuracy. Two different cards differ in at least four dots.
 - **Uneven walls** (`js/measure.js`). A flat-wall calculation fails on rough plaster: in simulation it was wrong by up to 1.8 mm (95th percentile, five photos from wide angles). So Telltale solves the camera positions, the focal length and the tilt and height of each card together. The same test then gives 0.014 mm.
-- **Damp paper**. Paper swells. Cards A and B sit on wall that has no crack, so the distance between them cannot change. If it seems to, the paper changed, and the reading is corrected. Without this step the error in the picture test is seven times larger.
+- **Damp paper**. Paper swells. Cards A and B sit on wall that has no crack, so the distance between them cannot change. If it seems to, the paper changed, and the reading is corrected. Without this step the error in the picture test is about six times larger.
 - **Refusing**. Blurred, distant, bent or loose cards, too few photos, or photos from one side only give a reason and no number.
 
 Plain JavaScript, no libraries, no server.
@@ -29,10 +29,10 @@ Plain JavaScript, no libraries, no server.
 
 | Check | What it does | Result |
 |---|---|---|
-| `render.py`, `check.py` | 240 drawn photos of 40 walls: slant, blur, noise, uneven light, lens bend, JPEG. The drawing code shares nothing with the reader | cards found in all 240; error 0.02 mm (median), 0.12 mm (worst) |
+| `render.py`, `check.py` | 480 drawn photos of 80 walls, in two sets of 40: slant, blur, noise, uneven light, lens bend, JPEG. The drawing code shares nothing with the reader | cards found in all 480; error 0.02 mm (median), 0.13 mm (worst) |
 | `uneven.mjs` | Rough and smooth walls, 1 to 8 photos. Nothing moves, so any reading is an error | five photos: at most 0.02 mm (95th percentile) |
 
-Nothing under 0.1 mm is ever reported as movement. In the 14 drawn walls that did not move, the largest reading was 0.04 mm.
+Nothing under 0.1 mm is ever reported as movement. That is not a guarantee: 28 of the drawn walls did not move, and one of them read 0.13 mm, so it was wrongly called moving. It is in the second set (`python3 eval/render.py OUT 40 1`). These tests use three photos per visit; the app asks for five.
 
 ## Limits
 
